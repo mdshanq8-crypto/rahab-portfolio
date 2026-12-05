@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahab | My Portfolio</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #101827;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    background: #18243b;
+}
+
+header h2 {
+    color: cyan;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 15px;
+}
+
+.hero h1 {
+    color: cyan;
+    font-size: 38px;
+}
+
+section {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+button {
+    background: cyan;
+    color: black;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #18243b;
+}
+
+@media(max-width: 600px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Rahab.dev</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Hello, I'm Rahab!</h1>
+    <h3>Future Web Developer</h3>
+    <p>Learning today, building tomorrow.</p>
+    <button onclick="welcome()">Say Hello</button>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am learning web development.</p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <p>HTML | CSS | JavaScript</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Thanks for visiting my website!</p>
+</section>
+
+<footer>
+    © 2026 Rahab.dev
+</footer>
+
+<script>
+function welcome() {
+    alert("Welcome to my website!");
+}
+</script>
+
+</body>
+</html>
